@@ -3,7 +3,7 @@ from app import app
 def test_home_says_hello():
     resp = app.test_client().get("/")
     assert resp.status_code == 200
-    assert b"Hello from aa" in resp.data
+    assert b"Hello from KSIT" in resp.data
 
 def test_health():
     resp = app.test_client().get("/health")
